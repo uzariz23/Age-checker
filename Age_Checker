@@ -1,0 +1,9 @@
+age = int(input("Enter your age: "))
+if age < 0 or age > 120:
+        print("Error: Age is outside a reasonable range (0-120).")
+elif age % 2 == 0:
+        print(f"Your age ({age}) is even.")
+else:
+        print(f"Your age ({age}) is odd.")
+        except ValueError:
+print("Error: Invalid input. Please enter a valid integer for age.")
